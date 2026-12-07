@@ -1,0 +1,6 @@
+# Keep frozen files byte-identical on every OS so SHA-256 checks pass in Colab (Linux) and Windows.
+*.py   text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
+*.md   text eol=lf
+*.csv  text eol=lf

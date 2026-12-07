@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "m_test_01",
+    "source": "manual",
+    "split": "test",
+    "family": "T1_rate_first_qty_last",
+    "message": "rate batao georgette ka, maroon colour, 300 mtr",
+    "label": {
+      "item": "georgette",
+      "quantity": 300,
+      "unit": "meters",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_02",
+    "source": "manual",
+    "split": "test",
+    "family": "T1_rate_first_qty_last",
+    "message": "price kya chalega viscose ka sky blue, 250 yds",
+    "label": {
+      "item": "viscose",
+      "quantity": 250,
+      "unit": "yards",
+      "color": "sky blue",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_03",
+    "source": "manual",
+    "split": "test",
+    "family": "T2_devanagari_b",
+    "message": "मुझे 200 मीटर रेयॉन चाहिए, नीले रंग में",
+    "label": {
+      "item": "rayon",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_04",
+    "source": "manual",
+    "split": "test",
+    "family": "T2_devanagari_b",
+    "message": "डेनिम का रेट क्या है, काला?",
+    "label": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": "black",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_05",
+    "source": "manual",
+    "split": "test",
+    "family": "T3_formal_english",
+    "message": "Please confirm availability of 40 rolls black denim.",
+    "label": {
+      "item": "denim",
+      "quantity": 40,
+      "unit": "rolls",
+      "color": "black",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_06",
+    "source": "manual",
+    "split": "test",
+    "family": "T3_formal_english",
+    "message": "Kindly share your best price for 1200 meters polyester, white.",
+    "label": {
+      "item": "polyester",
+      "quantity": 1200,
+      "unit": "meters",
+      "color": "white",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_07",
+    "source": "manual",
+    "split": "test",
+    "family": "T3_formal_english",
+    "message": "We would like to place an order for 75 kg lycra in navy blue.",
+    "label": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_08",
+    "source": "manual",
+    "split": "test",
+    "family": "T4_delivery_followup",
+    "message": "kal wala 100m satin ka maal kab tak pahuchega?",
+    "label": {
+      "item": "satin",
+      "quantity": 100,
+      "unit": "meters",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_09",
+    "source": "manual",
+    "split": "test",
+    "family": "T4_delivery_followup",
+    "message": "bhai mera linen ka parcel abhi tak nahi aaya, 30 thaan tha",
+    "label": {
+      "item": "linen",
+      "quantity": 30,
+      "unit": "thaan",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_10",
+    "source": "manual",
+    "split": "test",
+    "family": "T5_complaint_story",
+    "message": "pichle hafte jo 50 kg cotton bheja tha usme rang kaccha nikla, wapas lo",
+    "label": {
+      "item": "cotton",
+      "quantity": 50,
+      "unit": "kg",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_11",
+    "source": "manual",
+    "split": "test",
+    "family": "T5_complaint_story",
+    "message": "ye khadi ka 20 pieces damage aaya hai, return karna hai",
+    "label": {
+      "item": "khadi",
+      "quantity": 20,
+      "unit": "pieces",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_12",
+    "source": "manual",
+    "split": "test",
+    "family": "T6_typo_sample",
+    "message": "sampl bhejo chifon pink ka, 2 mtr",
+    "label": {
+      "item": "chiffon",
+      "quantity": 2,
+      "unit": "meters",
+      "color": "pink",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_13",
+    "source": "manual",
+    "split": "test",
+    "family": "T6_typo_sample",
+    "message": "bhai velvt ka sampel mil jayega kya? maroon",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "maroon",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_14",
+    "source": "manual",
+    "split": "test",
+    "family": "T6_typo_sample",
+    "message": "ek swatch card bhej do polycotton ka",
+    "label": {
+      "item": "poly cotton",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_15",
+    "source": "manual",
+    "split": "test",
+    "family": "T7_number_words",
+    "message": "dedh sau meter crepe chahiye, black",
+    "label": {
+      "item": "crepe",
+      "quantity": 150,
+      "unit": "meters",
+      "color": "black",
+      "intent": "order"
+    },
+    "qty_in_words": true,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_16",
+    "source": "manual",
+    "split": "test",
+    "family": "T7_number_words",
+    "message": "paanch sau gaj mulmul safed mil jayega?",
+    "label": {
+      "item": "mulmul",
+      "quantity": 500,
+      "unit": "yards",
+      "color": "white",
+      "intent": "availability_check"
+    },
+    "qty_in_words": true,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_17",
+    "source": "manual",
+    "split": "test",
+    "family": "T7_number_words",
+    "message": "do thaan corduroy bhej dena, bottle green",
+    "label": {
+      "item": "corduroy",
+      "quantity": 2,
+      "unit": "thaan",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "qty_in_words": true,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_18",
+    "source": "manual",
+    "split": "test",
+    "family": "T8_vague_missing",
+    "message": "bhai kuch naya aaya hai kya?",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_19",
+    "source": "manual",
+    "split": "test",
+    "family": "T8_vague_missing",
+    "message": "kya rate chal raha hai aaj?",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_test_20",
+    "source": "manual",
+    "split": "test",
+    "family": "T8_vague_missing",
+    "message": "acha dekhta hu, thanks",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "unclear"
+    },
+    "qty_in_words": false,
+    "cv_fold": null
+  },
+  {
+    "id": "m_train_01",
+    "source": "manual",
+    "split": "train",
+    "family": "M1_qty_first_chahiye",
+    "message": "bhai 500m poly coton blue chahiye kal tak, rate kya hai?",
+    "label": {
+      "item": "poly cotton",
+      "quantity": 500,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_02",
+    "source": "manual",
+    "split": "train",
+    "family": "M1_qty_first_chahiye",
+    "message": "200 mtr cotton red chahiye",
+    "label": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_03",
+    "source": "manual",
+    "split": "train",
+    "family": "M1_qty_first_chahiye",
+    "message": "300m rayon green chahiye bhai urgent",
+    "label": {
+      "item": "rayon",
+      "quantity": 300,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_04",
+    "source": "manual",
+    "split": "train",
+    "family": "M1_qty_first_chahiye",
+    "message": "50 kg lycra black chahiye",
+    "label": {
+      "item": "lycra",
+      "quantity": 50,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_05",
+    "source": "manual",
+    "split": "train",
+    "family": "M1_qty_first_chahiye",
+    "message": "1000 yds polyester white chahiye, kal tak",
+    "label": {
+      "item": "polyester",
+      "quantity": 1000,
+      "unit": "yards",
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_06",
+    "source": "manual",
+    "split": "train",
+    "family": "M2_kya_hai_stock",
+    "message": "bhai satin yellow available hai kya? 100 mtr",
+    "label": {
+      "item": "satin",
+      "quantity": 100,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_07",
+    "source": "manual",
+    "split": "train",
+    "family": "M2_kya_hai_stock",
+    "message": "georgette pink stock me hai?",
+    "label": {
+      "item": "georgette",
+      "quantity": null,
+      "unit": null,
+      "color": "pink",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_08",
+    "source": "manual",
+    "split": "train",
+    "family": "M2_kya_hai_stock",
+    "message": "denim navy blue 60 rolls hai kya aapke paas",
+    "label": {
+      "item": "denim",
+      "quantity": 60,
+      "unit": "rolls",
+      "color": "navy blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_09",
+    "source": "manual",
+    "split": "train",
+    "family": "M2_kya_hai_stock",
+    "message": "chiffon ka stock hai kya",
+    "label": {
+      "item": "chiffon",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_10",
+    "source": "manual",
+    "split": "train",
+    "family": "M2_kya_hai_stock",
+    "message": "do you have 25 kg fleece in grey?",
+    "label": {
+      "item": "fleece",
+      "quantity": 25,
+      "unit": "kg",
+      "color": "grey",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_11",
+    "source": "manual",
+    "split": "train",
+    "family": "M3_rate_kya_hai",
+    "message": "cotton ka rate kya hai bhai",
+    "label": {
+      "item": "cotton",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_12",
+    "source": "manual",
+    "split": "train",
+    "family": "M3_rate_kya_hai",
+    "message": "viscose black 400m ka rate batao",
+    "label": {
+      "item": "viscose",
+      "quantity": 400,
+      "unit": "meters",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_13",
+    "source": "manual",
+    "split": "train",
+    "family": "M3_rate_kya_hai",
+    "message": "poly cotton ka kya bhaav chal raha hai, white",
+    "label": {
+      "item": "poly cotton",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_14",
+    "source": "manual",
+    "split": "train",
+    "family": "M3_rate_kya_hai",
+    "message": "linen 150 mtr ka price?",
+    "label": {
+      "item": "linen",
+      "quantity": 150,
+      "unit": "meters",
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_15",
+    "source": "manual",
+    "split": "train",
+    "family": "M3_rate_kya_hai",
+    "message": "velvet maroon rate per meter?",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_16",
+    "source": "manual",
+    "split": "train",
+    "family": "M4_bhej_do",
+    "message": "20 thaan khadi bhej do cream colour",
+    "label": {
+      "item": "khadi",
+      "quantity": 20,
+      "unit": "thaan",
+      "color": "cream",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_17",
+    "source": "manual",
+    "split": "train",
+    "family": "M4_bhej_do",
+    "message": "bhai 5 roll canvas olive green bhej dena",
+    "label": {
+      "item": "canvas",
+      "quantity": 5,
+      "unit": "rolls",
+      "color": "olive green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_18",
+    "source": "manual",
+    "split": "train",
+    "family": "M4_bhej_do",
+    "message": "10 thaan mulmul safed bhej do",
+    "label": {
+      "item": "mulmul",
+      "quantity": 10,
+      "unit": "thaan",
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_19",
+    "source": "manual",
+    "split": "train",
+    "family": "M4_bhej_do",
+    "message": "order karna hai 75m denim blue",
+    "label": {
+      "item": "denim",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_20",
+    "source": "manual",
+    "split": "train",
+    "family": "M4_bhej_do",
+    "message": "confirm kar do 90 kg polyester black ka order",
+    "label": {
+      "item": "polyester",
+      "quantity": 90,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 0
+  },
+  {
+    "id": "m_train_21",
+    "source": "manual",
+    "split": "train",
+    "family": "M5_devanagari_a",
+    "message": "500 मीटर कॉटन चाहिए सफेद",
+    "label": {
+      "item": "cotton",
+      "quantity": 500,
+      "unit": "meters",
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_22",
+    "source": "manual",
+    "split": "train",
+    "family": "M5_devanagari_a",
+    "message": "सैटिन का रेट बताओ, गुलाबी",
+    "label": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": "pink",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_23",
+    "source": "manual",
+    "split": "train",
+    "family": "M5_devanagari_a",
+    "message": "जॉर्जेट मिलेगा क्या 100 मीटर?",
+    "label": {
+      "item": "georgette",
+      "quantity": 100,
+      "unit": "meters",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 1
+  },
+  {
+    "id": "m_train_24",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "mera order kab aayega? 200m rayon tha",
+    "label": {
+      "item": "rayon",
+      "quantity": 200,
+      "unit": "meters",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_25",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "tracking batao, cotton 40 thaan ka parcel",
+    "label": {
+      "item": "cotton",
+      "quantity": 40,
+      "unit": "thaan",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_26",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "30 kg viscose me defect hai, claim karna hai",
+    "label": {
+      "item": "viscose",
+      "quantity": 30,
+      "unit": "kg",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_27",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "colour match nahi hua, red satin wapas bhej raha hu",
+    "label": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_28",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "sample chahiye georgette ka blue",
+    "label": {
+      "item": "georgette",
+      "quantity": null,
+      "unit": null,
+      "color": "blue",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_29",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "satin ka 80m ka kitna lagega?",
+    "label": {
+      "item": "satin",
+      "quantity": 80,
+      "unit": "meters",
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "m_train_30",
+    "source": "manual",
+    "split": "train",
+    "family": "M6_ops_mixed",
+    "message": "hello bhai",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "unclear"
+    },
+    "qty_in_words": false,
+    "cv_fold": 2
+  },
+  {
+    "id": "s_001",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "Bhaiya blue rayoon 30 kilo chahiye 🙏",
+    "label": {
+      "item": "rayon",
+      "quantity": 30,
+      "unit": "kg",
+      "color": "blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} {qu} chahiye",
+      "item_surface": "rayoon",
+      "color_surface": "blue",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_002",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhai 20yds chiffon maroon chahiye",
+    "label": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "yards",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "chiffon",
+      "color_surface": "maroon",
+      "unit_surface": "yds"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_003",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "120 meter green dennim lena hai",
+    "label": {
+      "item": "denim",
+      "quantity": 120,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {c} {i} lena hai",
+      "item_surface": "dennim",
+      "color_surface": "green",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_004",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "purple rayn 100 metre chahiye",
+    "label": {
+      "item": "rayon",
+      "quantity": 100,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} {qu} chahiye",
+      "item_surface": "rayn",
+      "color_surface": "purple",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_005",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhaiya 150 mtrs cordduroy navy chahiye",
+    "label": {
+      "item": "corduroy",
+      "quantity": 150,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "cordduroy",
+      "color_surface": "navy",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_006",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhaiya 600m goergette aasmani chahiye urgent",
+    "label": {
+      "item": "georgette",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "goergette",
+      "color_surface": "aasmani",
+      "unit_surface": "m"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_007",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "pink creep 60 kgs chahiye jaldi",
+    "label": {
+      "item": "crepe",
+      "quantity": 60,
+      "unit": "kg",
+      "color": "pink",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} {qu} chahiye",
+      "item_surface": "creep",
+      "color_surface": "pink",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_008",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhaiya 20 metre mulmuul bottle green chahiye 🙏",
+    "label": {
+      "item": "mulmul",
+      "quantity": 20,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "mulmuul",
+      "color_surface": "bottle green",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_009",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "1 thaans navy mulmul lena hai 🙏",
+    "label": {
+      "item": "mulmul",
+      "quantity": 1,
+      "unit": "thaan",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {c} {i} lena hai",
+      "item_surface": "mulmul",
+      "color_surface": "navy",
+      "unit_surface": "thaans"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_010",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhai 50yds denem yellow chahiye jaldi",
+    "label": {
+      "item": "denim",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "denem",
+      "color_surface": "yellow",
+      "unit_surface": "yds"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_011",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "bhaiya 75 metre velvet grey chahiye asap",
+    "label": {
+      "item": "velvet",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "grey",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "velvet",
+      "color_surface": "grey",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_012",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "yaar 1000 meters khadi yellow chahiye kal tak",
+    "label": {
+      "item": "khadi",
+      "quantity": 1000,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} chahiye",
+      "item_surface": "khadi",
+      "color_surface": "yellow",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_013",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S01_order_qty_first",
+    "message": "Yaar sky blue veelvet 10 roll chahiye urgent",
+    "label": {
+      "item": "velvet",
+      "quantity": 10,
+      "unit": "rolls",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} {qu} chahiye",
+      "item_surface": "veelvet",
+      "color_surface": "sky blue",
+      "unit_surface": "roll"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_014",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "Yaar pls send 20 meters poly cotno maroon asap",
+    "label": {
+      "item": "poly cotton",
+      "quantity": 20,
+      "unit": "meters",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "pls send {qu} {i} {c}",
+      "item_surface": "poly cotno",
+      "color_surface": "maroon",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_015",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "pls send 200kg khdai maroon",
+    "label": {
+      "item": "khadi",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "pls send {qu} {i} {c}",
+      "item_surface": "khdai",
+      "color_surface": "maroon",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_016",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "pls send 120mtr raon red pls",
+    "label": {
+      "item": "rayon",
+      "quantity": 120,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "pls send {qu} {i} {c}",
+      "item_surface": "raon",
+      "color_surface": "red",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_017",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "fleeec white 600mtr bhej do",
+    "label": {
+      "item": "fleece",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "fleeec",
+      "color_surface": "white",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_018",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "cordroy navy 30 than bhej do",
+    "label": {
+      "item": "corduroy",
+      "quantity": 30,
+      "unit": "thaan",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "cordroy",
+      "color_surface": "navy",
+      "unit_surface": "than"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_019",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "sir poly cotton lal 10 kgs bhej do",
+    "label": {
+      "item": "poly cotton",
+      "quantity": 10,
+      "unit": "kg",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "poly cotton",
+      "color_surface": "lal",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_020",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "bhaiya jorjet black 100yds bhej do 🙏",
+    "label": {
+      "item": "georgette",
+      "quantity": 100,
+      "unit": "yards",
+      "color": "black",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "jorjet",
+      "color_surface": "black",
+      "unit_surface": "yds"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_021",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "pls send 4 than malmal cream pls",
+    "label": {
+      "item": "mulmul",
+      "quantity": 4,
+      "unit": "thaan",
+      "color": "cream",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "pls send {qu} {i} {c}",
+      "item_surface": "malmal",
+      "color_surface": "cream",
+      "unit_surface": "than"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_022",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "coton sky blue 100 kilo bhej do",
+    "label": {
+      "item": "cotton",
+      "quantity": 100,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "coton",
+      "color_surface": "sky blue",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_023",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "600 metre linan yellow bhej dena",
+    "label": {
+      "item": "linen",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} bhej dena",
+      "item_surface": "linan",
+      "color_surface": "yellow",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_024",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "denim safed 12 rolls bhej do urgent",
+    "label": {
+      "item": "denim",
+      "quantity": 12,
+      "unit": "rolls",
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} bhej do",
+      "item_surface": "denim",
+      "color_surface": "safed",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_025",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "20 mtrs mulul bottle green bhej dena",
+    "label": {
+      "item": "mulmul",
+      "quantity": 20,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} bhej dena",
+      "item_surface": "mulul",
+      "color_surface": "bottle green",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_026",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S02_order_send",
+    "message": "Pls send 40 meters lycra neela",
+    "label": {
+      "item": "lycra",
+      "quantity": 40,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "pls send {qu} {i} {c}",
+      "item_surface": "lycra",
+      "color_surface": "neela",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_027",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "order lock karo 75 mtrs p.cotton orange",
+    "label": {
+      "item": "poly cotton",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "orange",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "order lock karo {qu} {i} {c}",
+      "item_surface": "p.cotton",
+      "color_surface": "orange",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_028",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "yaar 1 rolls georgette (peela) ka order confirm karo kal tak",
+    "label": {
+      "item": "georgette",
+      "quantity": 1,
+      "unit": "rolls",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "georgette",
+      "color_surface": "peela",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_029",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "Yaar rayon purple ka order dena hai, 10 rolls urgent",
+    "label": {
+      "item": "rayon",
+      "quantity": 10,
+      "unit": "rolls",
+      "color": "purple",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka order dena hai, {qu}",
+      "item_surface": "rayon",
+      "color_surface": "purple",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_030",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "25 metre cordroy (cream) ka order confirm karo",
+    "label": {
+      "item": "corduroy",
+      "quantity": 25,
+      "unit": "meters",
+      "color": "cream",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "cordroy",
+      "color_surface": "cream",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_031",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "Order lock karo 1000 metre jorjet navy asap",
+    "label": {
+      "item": "georgette",
+      "quantity": 1000,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "order lock karo {qu} {i} {c}",
+      "item_surface": "jorjet",
+      "color_surface": "navy",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_032",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "chiffon navy blue ka order dena hai, 250 mtrs jaldi",
+    "label": {
+      "item": "chiffon",
+      "quantity": 250,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka order dena hai, {qu}",
+      "item_surface": "chiffon",
+      "color_surface": "navy blue",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_033",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "50 kilo linnan (gray) ka order confirm karo",
+    "label": {
+      "item": "linen",
+      "quantity": 50,
+      "unit": "kg",
+      "color": "grey",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "linnan",
+      "color_surface": "gray",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_034",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "order lock karo 60 meters cordroy nila pls",
+    "label": {
+      "item": "corduroy",
+      "quantity": 60,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "order lock karo {qu} {i} {c}",
+      "item_surface": "cordroy",
+      "color_surface": "nila",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_035",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "200 kgs mulmul (bottle green) ka order confirm karo",
+    "label": {
+      "item": "mulmul",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "mulmul",
+      "color_surface": "bottle green",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_036",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "bhaiya 12 pcs linen (maroon) ka order confirm karo pls",
+    "label": {
+      "item": "linen",
+      "quantity": 12,
+      "unit": "pieces",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "linen",
+      "color_surface": "maroon",
+      "unit_surface": "pcs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_037",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "chiffon purple ka order dena hai, 75m",
+    "label": {
+      "item": "chiffon",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka order dena hai, {qu}",
+      "item_surface": "chiffon",
+      "color_surface": "purple",
+      "unit_surface": "m"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_038",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "100 pieces fleece (hara) ka order confirm karo asap",
+    "label": {
+      "item": "fleece",
+      "quantity": 100,
+      "unit": "pieces",
+      "color": "green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "fleece",
+      "color_surface": "hara",
+      "unit_surface": "pieces"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_039",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S03_order_confirm",
+    "message": "75 metre khdi (aasmani) ka order confirm karo urgent",
+    "label": {
+      "item": "khadi",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ({c}) ka order confirm karo",
+      "item_surface": "khdi",
+      "color_surface": "aasmani",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_040",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "rate? 75mtr canvas kala jaldi",
+    "label": {
+      "item": "canvas",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "canvas",
+      "color_surface": "kala",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_041",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "bhai rate? 25 pieces p.cotton pink jaldi",
+    "label": {
+      "item": "poly cotton",
+      "quantity": 25,
+      "unit": "pieces",
+      "color": "pink",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "p.cotton",
+      "color_surface": "pink",
+      "unit_surface": "pieces"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_042",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "rate? 80 m likra maroon",
+    "label": {
+      "item": "lycra",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "likra",
+      "color_surface": "maroon",
+      "unit_surface": "m"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_043",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "bhai 15 rolls canvs blue ka rate kya hai kal tak",
+    "label": {
+      "item": "canvas",
+      "quantity": 15,
+      "unit": "rolls",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "canvs",
+      "color_surface": "blue",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_044",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "200 mtrs fleece cream ka rate kya hai",
+    "label": {
+      "item": "fleece",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "cream",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "fleece",
+      "color_surface": "cream",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_045",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "sir 200kg veelvet maroon ka rate kya hai pls",
+    "label": {
+      "item": "velvet",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "veelvet",
+      "color_surface": "maroon",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_046",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "bhaiya shifon ka sky blue 200 kilo ka kya bhaav",
+    "label": {
+      "item": "chiffon",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka {c} {qu} ka kya bhaav",
+      "item_surface": "shifon",
+      "color_surface": "sky blue",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_047",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "yaar 200 yd kotton grey ka rate kya hai",
+    "label": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "yards",
+      "color": "grey",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "kotton",
+      "color_surface": "grey",
+      "unit_surface": "yd"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_048",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "bhai rate? 250 meters rayan red 🙏",
+    "label": {
+      "item": "rayon",
+      "quantity": 250,
+      "unit": "meters",
+      "color": "red",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "rayan",
+      "color_surface": "red",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_049",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "75 kg lycra kesariya ka rate kya hai asap",
+    "label": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "orange",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "lycra",
+      "color_surface": "kesariya",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_050",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "Rate? 75 meter lyccra navy jaldi",
+    "label": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "lyccra",
+      "color_surface": "navy",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_051",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "Rate? 80 meters jorjet bottle green asap",
+    "label": {
+      "item": "georgette",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "rate? {qu} {i} {c}",
+      "item_surface": "jorjet",
+      "color_surface": "bottle green",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_052",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S04_price_with_qty",
+    "message": "75 kilo poly maroon ka rate kya hai pls",
+    "label": {
+      "item": "polyester",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ka rate kya hai",
+      "item_surface": "poly",
+      "color_surface": "maroon",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_053",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "LINAN KA RATE BHEJO 🙏",
+    "label": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka rate bhejo",
+      "item_surface": "linan",
+      "color_surface": "maroon",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_054",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "sir veelvet per meter kitna padega urgent",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} per meter kitna padega",
+      "item_surface": "veelvet",
+      "color_surface": "sky blue",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_055",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "Sir grey deenem ka bhav? kal tak",
+    "label": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": "grey",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} ka bhav?",
+      "item_surface": "deenem",
+      "color_surface": "grey",
+      "unit_surface": "than"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_056",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "canvas ka rate bhejo jaldi",
+    "label": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka rate bhejo",
+      "item_surface": "canvas",
+      "color_surface": "grey",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_057",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "sir denem ka rate bhejo",
+    "label": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka rate bhejo",
+      "item_surface": "denem",
+      "color_surface": "bottle green",
+      "unit_surface": "m"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_058",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "poly per meter kitna padega kal tak",
+    "label": {
+      "item": "polyester",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} per meter kitna padega",
+      "item_surface": "poly",
+      "color_surface": "maroon",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_059",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "sir red linn ka bhav? urgent",
+    "label": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} ka bhav?",
+      "item_surface": "linn",
+      "color_surface": "red",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_060",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "bhaiya jorjjet ka rate bhejo urgent",
+    "label": {
+      "item": "georgette",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka rate bhejo",
+      "item_surface": "jorjjet",
+      "color_surface": "neela",
+      "unit_surface": "m"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_061",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "Likkra white price kya chal raha pls",
+    "label": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} price kya chal raha",
+      "item_surface": "likkra",
+      "color_surface": "white",
+      "unit_surface": "yd"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_062",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "Cordroy per meter kitna padega",
+    "label": {
+      "item": "corduroy",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} per meter kitna padega",
+      "item_surface": "cordroy",
+      "color_surface": "navy blue",
+      "unit_surface": "yd"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_063",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "DENEM KA RATE BHEJO",
+    "label": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka rate bhejo",
+      "item_surface": "denem",
+      "color_surface": "lal",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_064",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "kaala kahdi ka bhav? pls",
+    "label": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": "black",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} ka bhav?",
+      "item_surface": "kahdi",
+      "color_surface": "kaala",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_065",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S05_price_no_qty",
+    "message": "bhai laal canvas ka bhav? asap",
+    "label": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "price_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} ka bhav?",
+      "item_surface": "canvas",
+      "color_surface": "laal",
+      "unit_surface": "m"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_066",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "shifon orange hai kya? pls",
+    "label": {
+      "item": "chiffon",
+      "quantity": null,
+      "unit": null,
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} hai kya?",
+      "item_surface": "shifon",
+      "color_surface": "orange",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_067",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "bhai rayon nila milega? asap",
+    "label": {
+      "item": "rayon",
+      "quantity": null,
+      "unit": null,
+      "color": "blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} milega?",
+      "item_surface": "rayon",
+      "color_surface": "nila",
+      "unit_surface": "thaan"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_068",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "rayon aasmani stock me hai? 20 thaans chahiye 🙏",
+    "label": {
+      "item": "rayon",
+      "quantity": 20,
+      "unit": "thaan",
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} stock me hai? {qu} chahiye",
+      "item_surface": "rayon",
+      "color_surface": "aasmani",
+      "unit_surface": "thaans"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_069",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "satin sky blue milega? jaldi",
+    "label": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} milega?",
+      "item_surface": "satin",
+      "color_surface": "sky blue",
+      "unit_surface": "yd"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_070",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "do you have kotton in grey pls",
+    "label": {
+      "item": "cotton",
+      "quantity": null,
+      "unit": null,
+      "color": "grey",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "do you have {i} in {c}",
+      "item_surface": "kotton",
+      "color_surface": "grey",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_071",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "SATIN JAMUNI STOCK ME HAI? 250 METRE CHAHIYE 🙏",
+    "label": {
+      "item": "satin",
+      "quantity": 250,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} stock me hai? {qu} chahiye",
+      "item_surface": "satin",
+      "color_surface": "jamuni",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_072",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "sir khdi red stock me hai? 800 meter chahiye 🙏",
+    "label": {
+      "item": "khadi",
+      "quantity": 800,
+      "unit": "meters",
+      "color": "red",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} stock me hai? {qu} chahiye",
+      "item_surface": "khdi",
+      "color_surface": "red",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_073",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "polyyestar bottle green stock me hai? 40 kilo chahiye jaldi",
+    "label": {
+      "item": "polyester",
+      "quantity": 40,
+      "unit": "kg",
+      "color": "bottle green",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} stock me hai? {qu} chahiye",
+      "item_surface": "polyyestar",
+      "color_surface": "bottle green",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_074",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "bhaiya caanvas red milega? pls",
+    "label": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} milega?",
+      "item_surface": "caanvas",
+      "color_surface": "red",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_075",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "yaar do you have kotton in laal asap",
+    "label": {
+      "item": "cotton",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "do you have {i} in {c}",
+      "item_surface": "kotton",
+      "color_surface": "laal",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_076",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "georggette peela stock me hai? 200 meters chahiye pls",
+    "label": {
+      "item": "georgette",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} stock me hai? {qu} chahiye",
+      "item_surface": "georggette",
+      "color_surface": "peela",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_077",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "fleece gray hai kya? kal tak",
+    "label": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": "grey",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} hai kya?",
+      "item_surface": "fleece",
+      "color_surface": "gray",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_078",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S06_avail_have",
+    "message": "DO YOU HAVE CHIFFON IN JAMUNI",
+    "label": {
+      "item": "chiffon",
+      "quantity": null,
+      "unit": null,
+      "color": "purple",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "do you have {i} in {c}",
+      "item_surface": "chiffon",
+      "color_surface": "jamuni",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_079",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "yaar cordroy 20mtr available hai? kal tak",
+    "label": {
+      "item": "corduroy",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {qu} available hai?",
+      "item_surface": "cordroy",
+      "color_surface": "navy",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_080",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "sir visccose 20 rolls available hai?",
+    "label": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {qu} available hai?",
+      "item_surface": "visccose",
+      "color_surface": "safed",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_081",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "kitna stock hai likra peela ka kal tak",
+    "label": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": "yellow",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "kitna stock hai {i} {c} ka",
+      "item_surface": "likra",
+      "color_surface": "peela",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_082",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "kitna stock hai rayon aasmani ka",
+    "label": {
+      "item": "rayon",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "kitna stock hai {i} {c} ka",
+      "item_surface": "rayon",
+      "color_surface": "aasmani",
+      "unit_surface": "thaans"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_083",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "bhaiya 120 kilo fleece kesariya ready hai kya urgent",
+    "label": {
+      "item": "fleece",
+      "quantity": 120,
+      "unit": "kg",
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ready hai kya",
+      "item_surface": "fleece",
+      "color_surface": "kesariya",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_084",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "Bhaiya canvas 4 rolls available hai?",
+    "label": {
+      "item": "canvas",
+      "quantity": 4,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {qu} available hai?",
+      "item_surface": "canvas",
+      "color_surface": "cream",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_085",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "75 meter linen bottle green ready hai kya",
+    "label": {
+      "item": "linen",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ready hai kya",
+      "item_surface": "linen",
+      "color_surface": "bottle green",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_086",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "RAYON 40 KG AVAILABLE HAI?",
+    "label": {
+      "item": "rayon",
+      "quantity": 40,
+      "unit": "kg",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {qu} available hai?",
+      "item_surface": "rayon",
+      "color_surface": "bottle green",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_087",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "bhai kitna stock hai cannvas orange ka",
+    "label": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "kitna stock hai {i} {c} ka",
+      "item_surface": "cannvas",
+      "color_surface": "orange",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_088",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "bhai 600mtr viscose pink ready hai kya kal tak",
+    "label": {
+      "item": "viscose",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "pink",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ready hai kya",
+      "item_surface": "viscose",
+      "color_surface": "pink",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_089",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "20 kg viscose navy blue ready hai kya",
+    "label": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "kg",
+      "color": "navy blue",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ready hai kya",
+      "item_surface": "viscose",
+      "color_surface": "navy blue",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_090",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S07_avail_ready",
+    "message": "bhaiya 50 yards viscos brown ready hai kya pls",
+    "label": {
+      "item": "viscose",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "brown",
+      "intent": "availability_check"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} ready hai kya",
+      "item_surface": "viscos",
+      "color_surface": "brown",
+      "unit_surface": "yards"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_091",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "bhaiya mulmul gray ka sample bhejo pls",
+    "label": {
+      "item": "mulmul",
+      "quantity": null,
+      "unit": null,
+      "color": "grey",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka sample bhejo",
+      "item_surface": "mulmul",
+      "color_surface": "gray",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_092",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "POLYESTER KA SHADE CARD CHAHIYE 🙏",
+    "label": {
+      "item": "polyester",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka shade card chahiye",
+      "item_surface": "polyester",
+      "color_surface": "black",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_093",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "swatch bhej do fleece brown jaldi",
+    "label": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": "brown",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "swatch bhej do {i} {c}",
+      "item_surface": "fleece",
+      "color_surface": "brown",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_094",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "Bhaiya likra ka shade card chahiye",
+    "label": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka shade card chahiye",
+      "item_surface": "likra",
+      "color_surface": "safed",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_095",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "makhmal green ka sample bhejo",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "green",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka sample bhejo",
+      "item_surface": "makhmal",
+      "color_surface": "green",
+      "unit_surface": "gaj"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_096",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "swatch bhej do vlevet safaid",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "swatch bhej do {i} {c}",
+      "item_surface": "vlevet",
+      "color_surface": "safaid",
+      "unit_surface": "gaj"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_097",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "Sample mil sakta hai likra ka? jaldi",
+    "label": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "sample mil sakta hai {i} ka?",
+      "item_surface": "likra",
+      "color_surface": "blue",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_098",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "sample mil sakta hai cordruoy ka?",
+    "label": {
+      "item": "corduroy",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "sample mil sakta hai {i} ka?",
+      "item_surface": "cordruoy",
+      "color_surface": "kala",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_099",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "swatch bhej do polyester lal pls",
+    "label": {
+      "item": "polyester",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "swatch bhej do {i} {c}",
+      "item_surface": "polyester",
+      "color_surface": "lal",
+      "unit_surface": "m"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_100",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "sample mil sakta hai malmal ka?",
+    "label": {
+      "item": "mulmul",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "sample mil sakta hai {i} ka?",
+      "item_surface": "malmal",
+      "color_surface": "safaid",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_101",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "bhai cotton gulabi ka sample bhejo pls",
+    "label": {
+      "item": "cotton",
+      "quantity": null,
+      "unit": null,
+      "color": "pink",
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} ka sample bhejo",
+      "item_surface": "cotton",
+      "color_surface": "gulabi",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_102",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S08_sample",
+    "message": "Bhai sample mil sakta hai viscos ka? 🙏",
+    "label": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "sample_request"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "sample mil sakta hai {i} ka?",
+      "item_surface": "viscos",
+      "color_surface": "purple",
+      "unit_surface": "gaj"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_103",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "200 gaj crp ka order kab tak aayega jaldi",
+    "label": {
+      "item": "crepe",
+      "quantity": 200,
+      "unit": "yards",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ka order kab tak aayega",
+      "item_surface": "crp",
+      "color_surface": "brown",
+      "unit_surface": "gaj"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_104",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "yaar 300 yards satin ka order kab tak aayega jaldi",
+    "label": {
+      "item": "satin",
+      "quantity": 300,
+      "unit": "yards",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ka order kab tak aayega",
+      "item_surface": "satin",
+      "color_surface": "brown",
+      "unit_surface": "yards"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_105",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "sir 100yds mamlal ka order kab tak aayega",
+    "label": {
+      "item": "mulmul",
+      "quantity": 100,
+      "unit": "yards",
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} ka order kab tak aayega",
+      "item_surface": "mamlal",
+      "color_surface": "safed",
+      "unit_surface": "yds"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_106",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "fleece aasmani 100kg ka parcel kahan hai kal tak",
+    "label": {
+      "item": "fleece",
+      "quantity": 100,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} ka parcel kahan hai",
+      "item_surface": "fleece",
+      "color_surface": "aasmani",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_107",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "bhaiya mulmul ka maal abhi tak nahi pahuncha",
+    "label": {
+      "item": "mulmul",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka maal abhi tak nahi pahuncha",
+      "item_surface": "mulmul",
+      "color_surface": "black",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_108",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "sir fleece laal 800 meters ka parcel kahan hai",
+    "label": {
+      "item": "fleece",
+      "quantity": 800,
+      "unit": "meters",
+      "color": "red",
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} {c} {qu} ka parcel kahan hai",
+      "item_surface": "fleece",
+      "color_surface": "laal",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_109",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "polyestar ka maal abhi tak nahi pahuncha 🙏",
+    "label": {
+      "item": "polyester",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka maal abhi tak nahi pahuncha",
+      "item_surface": "polyestar",
+      "color_surface": "yellow",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_110",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "Sir p.cotton ka maal abhi tak nahi pahuncha jaldi",
+    "label": {
+      "item": "poly cotton",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka maal abhi tak nahi pahuncha",
+      "item_surface": "p.cotton",
+      "color_surface": "cream",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_111",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "bhaiya dispatch hua kya makhmal grey? kal tak",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "grey",
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "dispatch hua kya {i} {c}?",
+      "item_surface": "makhmal",
+      "color_surface": "grey",
+      "unit_surface": "thaans"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_112",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "viscos ka maal abhi tak nahi pahuncha pls",
+    "label": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka maal abhi tak nahi pahuncha",
+      "item_surface": "viscos",
+      "color_surface": "black",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_113",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "sir dispatch hua kya viscose kala? 🙏",
+    "label": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": "black",
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "dispatch hua kya {i} {c}?",
+      "item_surface": "viscose",
+      "color_surface": "kala",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_114",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S09_delivery",
+    "message": "dispatch hua kya georgette aasmani? urgent",
+    "label": {
+      "item": "georgette",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "delivery_status"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "dispatch hua kya {i} {c}?",
+      "item_surface": "georgette",
+      "color_surface": "aasmani",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_115",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "khadi ki quality theek nahi, credit note do",
+    "label": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ki quality theek nahi, credit note do",
+      "item_surface": "khadi",
+      "color_surface": "gulabi",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_116",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "lal denim me shade difference hai, complain karni hai",
+    "label": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} me shade difference hai, complain karni hai",
+      "item_surface": "denim",
+      "color_surface": "lal",
+      "unit_surface": "kilo"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_117",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "fleece ki quality theek nahi, credit note do",
+    "label": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ki quality theek nahi, credit note do",
+      "item_surface": "fleece",
+      "color_surface": "hara",
+      "unit_surface": "pc"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_118",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "Satin ki quality theek nahi, credit note do",
+    "label": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ki quality theek nahi, credit note do",
+      "item_surface": "satin",
+      "color_surface": "purple",
+      "unit_surface": "than"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_119",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "kadi ki quality theek nahi, credit note do",
+    "label": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ki quality theek nahi, credit note do",
+      "item_surface": "kadi",
+      "color_surface": "green",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_120",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "bhai white linan me shade difference hai, complain karni hai asap",
+    "label": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} me shade difference hai, complain karni hai",
+      "item_surface": "linan",
+      "color_surface": "white",
+      "unit_surface": "m"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_121",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "brown linen me shade difference hai, complain karni hai",
+    "label": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "brown",
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} me shade difference hai, complain karni hai",
+      "item_surface": "linen",
+      "color_surface": "brown",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_122",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "yaar crodroy ka 200 metre maal kharab hai, replace karo",
+    "label": {
+      "item": "corduroy",
+      "quantity": 200,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka {qu} maal kharab hai, replace karo",
+      "item_surface": "crodroy",
+      "color_surface": "bottle green",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_123",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "viscose ki quality theek nahi, credit note do",
+    "label": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ki quality theek nahi, credit note do",
+      "item_surface": "viscose",
+      "color_surface": "lal",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_124",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "fleece ka 20 mtrs maal kharab hai, replace karo asap",
+    "label": {
+      "item": "fleece",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka {qu} maal kharab hai, replace karo",
+      "item_surface": "fleece",
+      "color_surface": "red",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_125",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "shifon ka 20m maal kharab hai, replace karo pls",
+    "label": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} ka {qu} maal kharab hai, replace karo",
+      "item_surface": "shifon",
+      "color_surface": "gray",
+      "unit_surface": "m"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_126",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S10_complaint",
+    "message": "sir 400m crep peela return karna hai asap",
+    "label": {
+      "item": "crepe",
+      "quantity": 400,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "complaint_return"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} {i} {c} return karna hai",
+      "item_surface": "crep",
+      "color_surface": "peela",
+      "unit_surface": "m"
+    },
+    "cv_fold": 0
+  },
+  {
+    "id": "s_127",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "bhai I need 40kg of cream polyestar jaldi",
+    "label": {
+      "item": "polyester",
+      "quantity": 40,
+      "unit": "kg",
+      "color": "cream",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "I need {qu} of {c} {i}",
+      "item_surface": "polyestar",
+      "color_surface": "cream",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_128",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "bhai Want to buy 200 metre denem lal",
+    "label": {
+      "item": "denim",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Want to buy {qu} {i} {c}",
+      "item_surface": "denem",
+      "color_surface": "lal",
+      "unit_surface": "metre"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_129",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "bhai Please send 75 meter laal fleece today",
+    "label": {
+      "item": "fleece",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "fleece",
+      "color_surface": "laal",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_130",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "bhaiya Want to buy 100kgs velvet aasmani",
+    "label": {
+      "item": "velvet",
+      "quantity": 100,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Want to buy {qu} {i} {c}",
+      "item_surface": "velvet",
+      "color_surface": "aasmani",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_131",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "Want to buy 2 rolls malmmal jamuni urgent",
+    "label": {
+      "item": "mulmul",
+      "quantity": 2,
+      "unit": "rolls",
+      "color": "purple",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Want to buy {qu} {i} {c}",
+      "item_surface": "malmmal",
+      "color_surface": "jamuni",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_132",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "I need 10 rolls of peela fleece kal tak",
+    "label": {
+      "item": "fleece",
+      "quantity": 10,
+      "unit": "rolls",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "I need {qu} of {c} {i}",
+      "item_surface": "fleece",
+      "color_surface": "peela",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_133",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "Please send 50yds orange georgette today pls",
+    "label": {
+      "item": "georgette",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "orange",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "georgette",
+      "color_surface": "orange",
+      "unit_surface": "yds"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_134",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "BHAIYA PLEASE SEND 200 METER KALA VISCOS TODAY",
+    "label": {
+      "item": "viscose",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "black",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "viscos",
+      "color_surface": "kala",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_135",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "sir Please send 500 meters sky blue polyestar today",
+    "label": {
+      "item": "polyester",
+      "quantity": 500,
+      "unit": "meters",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "polyestar",
+      "color_surface": "sky blue",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_136",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "I need 50 mtrs of green rayan",
+    "label": {
+      "item": "rayon",
+      "quantity": 50,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "I need {qu} of {c} {i}",
+      "item_surface": "rayan",
+      "color_surface": "green",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_137",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "sir Please send 100 meters navy blue canvas today",
+    "label": {
+      "item": "canvas",
+      "quantity": 100,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "canvas",
+      "color_surface": "navy blue",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_138",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S11_english_order",
+    "message": "Please send 10 pieces red crepe today urgent",
+    "label": {
+      "item": "crepe",
+      "quantity": 10,
+      "unit": "pieces",
+      "color": "red",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "Please send {qu} {c} {i} today",
+      "item_surface": "crepe",
+      "color_surface": "red",
+      "unit_surface": "pieces"
+    },
+    "cv_fold": 1
+  },
+  {
+    "id": "s_139",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "12 rolls chahiye kottno",
+    "label": {
+      "item": "cotton",
+      "quantity": 12,
+      "unit": "rolls",
+      "color": null,
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} chahiye {i}",
+      "item_surface": "kottno",
+      "color_surface": "bottle green",
+      "unit_surface": "rolls"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_140",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "BROWN FLEECE CHAHIYE JALDI",
+    "label": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": "brown",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} chahiye",
+      "item_surface": "fleece",
+      "color_surface": "brown",
+      "unit_surface": "mtrs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_141",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "safed vlvet chahiye 🙏",
+    "label": {
+      "item": "velvet",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} chahiye",
+      "item_surface": "vlvet",
+      "color_surface": "safed",
+      "unit_surface": "meter"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_142",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "50 pcs chahiye saten kal tak",
+    "label": {
+      "item": "satin",
+      "quantity": 50,
+      "unit": "pieces",
+      "color": null,
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{qu} chahiye {i}",
+      "item_surface": "saten",
+      "color_surface": "yellow",
+      "unit_surface": "pcs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_143",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "cordroy chahiye kal tak",
+    "label": {
+      "item": "corduroy",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} chahiye",
+      "item_surface": "cordroy",
+      "color_surface": "sky blue",
+      "unit_surface": "thaan"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_144",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "yaar likra chahiye jaldi",
+    "label": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} chahiye",
+      "item_surface": "likra",
+      "color_surface": "hara",
+      "unit_surface": "roll"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_145",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "corduroy chahiye asap",
+    "label": {
+      "item": "corduroy",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{i} chahiye",
+      "item_surface": "corduroy",
+      "color_surface": "sky blue",
+      "unit_surface": "kg"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_146",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "purple chiffon chahiye",
+    "label": {
+      "item": "chiffon",
+      "quantity": null,
+      "unit": null,
+      "color": "purple",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} chahiye",
+      "item_surface": "chiffon",
+      "color_surface": "purple",
+      "unit_surface": "yards"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_147",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "kal baat karte hai jaldi",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "unclear"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "kal baat karte hai",
+      "item_surface": "viscose",
+      "color_surface": "cream",
+      "unit_surface": "thaans"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_148",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "kal baat karte hai kal tak",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "unclear"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "kal baat karte hai",
+      "item_surface": "canvas",
+      "color_surface": "bottle green",
+      "unit_surface": "kgs"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_149",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "ok done bhai",
+    "label": {
+      "item": null,
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "unclear"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "ok done bhai",
+      "item_surface": "cotton",
+      "color_surface": "bottle green",
+      "unit_surface": "meters"
+    },
+    "cv_fold": 2
+  },
+  {
+    "id": "s_150",
+    "source": "synthetic",
+    "split": "train",
+    "family": "S12_short_missing",
+    "message": "safed poly coton chahiye",
+    "label": {
+      "item": "poly cotton",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "order"
+    },
+    "qty_in_words": false,
+    "meta": {
+      "template": "{c} {i} chahiye",
+      "item_surface": "poly coton",
+      "color_surface": "safed",
+      "unit_surface": "mtr"
+    },
+    "cv_fold": 2
+  }
+]
