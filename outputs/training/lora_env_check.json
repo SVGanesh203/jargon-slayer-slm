@@ -1,0 +1,60 @@
+{
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "trainable_params": 9232384,
+  "total_params": 1552946688,
+  "n_layers": 28,
+  "adapter_dtypes_before_cast": {
+    "torch.float32": 392
+  },
+  "recast_to_fp32": false,
+  "base_frozen": true,
+  "micro_batch_results": [
+    {
+      "micro_batch": 2,
+      "loss": 0.3612,
+      "loss_finite": true,
+      "grads_finite": true,
+      "peak_mem_gb": 11.15
+    },
+    {
+      "micro_batch": 4,
+      "error": "CUDA OOM"
+    }
+  ],
+  "gpu": "Tesla T4",
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "packages": {
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "peft": "0.22.0",
+      "trl": null,
+      "datasets": "5.0.1"
+    },
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56,
+    "bf16_supported_diagnostic_only": true
+  }
+}

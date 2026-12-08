@@ -1,0 +1,24 @@
+{
+  "train_families": [
+    "M2_kya_hai_stock",
+    "M3_rate_kya_hai",
+    "M5_devanagari_a",
+    "M6_ops_mixed",
+    "S02_order_send",
+    "S03_order_confirm",
+    "S05_price_no_qty",
+    "S06_avail_have",
+    "S08_sample",
+    "S09_delivery",
+    "S11_english_order",
+    "S12_short_missing"
+  ],
+  "val_families": [
+    "M1_qty_first_chahiye",
+    "M4_bhej_do",
+    "S01_order_qty_first",
+    "S04_price_with_qty",
+    "S07_avail_ready",
+    "S10_complaint"
+  ]
+}

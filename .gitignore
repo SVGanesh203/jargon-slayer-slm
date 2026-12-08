@@ -5,3 +5,4 @@ __pycache__/
 *.safetensors
 *.bin
 *.pt
+!models/jargon_slayer_lora/adapter_model.safetensors

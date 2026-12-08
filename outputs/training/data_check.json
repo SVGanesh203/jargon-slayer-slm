@@ -1,0 +1,14 @@
+{
+  "n": 180,
+  "len_min": 717,
+  "len_mean": 732.6,
+  "len_p95": 742,
+  "len_max": 750,
+  "target_tokens_min": 28,
+  "target_tokens_max": 39,
+  "prompt_fraction_masked_mean": 0.9544,
+  "suggested_max_len": 768,
+  "truncated_examples": 0,
+  "im_end_id": 151645,
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+}

@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "m_train_01",
+    "message": "bhai 500m poly coton blue chahiye kal tak, rate kya hai?",
+    "gold": {
+      "item": "poly cotton",
+      "quantity": 500,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"poly cotton\", \"quantity\": 500, \"unit\": \"meters\", \"color\": \"blue\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "poly cotton",
+      "quantity": 500,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_02",
+    "message": "200 mtr cotton red chahiye",
+    "gold": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"cotton\", \"quantity\": 200, \"unit\": \"meters\", \"color\": \"red\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "red",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_03",
+    "message": "300m rayon green chahiye bhai urgent",
+    "gold": {
+      "item": "rayon",
+      "quantity": 300,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": 300, \"unit\": \"meters\", \"color\": \"green\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": 300,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_04",
+    "message": "50 kg lycra black chahiye",
+    "gold": {
+      "item": "lycra",
+      "quantity": 50,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"lycra\", \"quantity\": 50, \"unit\": \"kg\", \"color\": \"black\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "lycra",
+      "quantity": 50,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_05",
+    "message": "1000 yds polyester white chahiye, kal tak",
+    "gold": {
+      "item": "polyester",
+      "quantity": 1000,
+      "unit": "yards",
+      "color": "white",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"polyester\", \"quantity\": 1000, \"unit\": \"yards\", \"color\": \"white\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "polyester",
+      "quantity": 1000,
+      "unit": "yards",
+      "color": "white",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_16",
+    "message": "20 thaan khadi bhej do cream colour",
+    "gold": {
+      "item": "khadi",
+      "quantity": 20,
+      "unit": "thaan",
+      "color": "cream",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"khadi\", \"quantity\": 20, \"unit\": \"thaan\", \"color\": \"cream\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "khadi",
+      "quantity": 20,
+      "unit": "thaan",
+      "color": "cream",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_17",
+    "message": "bhai 5 roll canvas olive green bhej dena",
+    "gold": {
+      "item": "canvas",
+      "quantity": 5,
+      "unit": "rolls",
+      "color": "olive green",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"canvas\", \"quantity\": 5, \"unit\": \"rolls\", \"color\": \"olive green\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "canvas",
+      "quantity": 5,
+      "unit": "rolls",
+      "color": "olive green",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_18",
+    "message": "10 thaan mulmul safed bhej do",
+    "gold": {
+      "item": "mulmul",
+      "quantity": 10,
+      "unit": "thaan",
+      "color": "white",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"mulmul\", \"quantity\": 10, \"unit\": \"thaan\", \"color\": \"white\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "mulmul",
+      "quantity": 10,
+      "unit": "thaan",
+      "color": "white",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_19",
+    "message": "order karna hai 75m denim blue",
+    "gold": {
+      "item": "denim",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"denim\", \"quantity\": 75, \"unit\": \"meters\", \"color\": \"blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "denim",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "m_train_20",
+    "message": "confirm kar do 90 kg polyester black ka order",
+    "gold": {
+      "item": "polyester",
+      "quantity": 90,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"polyester\", \"quantity\": 90, \"unit\": \"kg\", \"color\": \"black\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "polyester",
+      "quantity": 90,
+      "unit": "kg",
+      "color": "black",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_001",
+    "message": "Bhaiya blue rayoon 30 kilo chahiye 🙏",
+    "gold": {
+      "item": "rayon",
+      "quantity": 30,
+      "unit": "kg",
+      "color": "blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": 30, \"unit\": \"kg\", \"color\": \"blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": 30,
+      "unit": "kg",
+      "color": "blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_002",
+    "message": "bhai 20yds chiffon maroon chahiye",
+    "gold": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "yards",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"chiffon\", \"quantity\": 20, \"unit\": \"yards\", \"color\": \"maroon\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "yards",
+      "color": "maroon",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_003",
+    "message": "120 meter green dennim lena hai",
+    "gold": {
+      "item": "denim",
+      "quantity": 120,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"denim\", \"quantity\": 120, \"unit\": \"meters\", \"color\": \"green\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "denim",
+      "quantity": 120,
+      "unit": "meters",
+      "color": "green",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_004",
+    "message": "purple rayn 100 metre chahiye",
+    "gold": {
+      "item": "rayon",
+      "quantity": 100,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": 100, \"unit\": \"meters\", \"color\": \"purple\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": 100,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_005",
+    "message": "bhaiya 150 mtrs cordduroy navy chahiye",
+    "gold": {
+      "item": "corduroy",
+      "quantity": 150,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"corduroy\", \"quantity\": 150, \"unit\": \"meters\", \"color\": \"navy blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "corduroy",
+      "quantity": 150,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 38,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_006",
+    "message": "bhaiya 600m goergette aasmani chahiye urgent",
+    "gold": {
+      "item": "georgette",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"georgette\", \"quantity\": 600, \"unit\": \"meters\", \"color\": \"sky blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "georgette",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_007",
+    "message": "pink creep 60 kgs chahiye jaldi",
+    "gold": {
+      "item": "crepe",
+      "quantity": 60,
+      "unit": "kg",
+      "color": "pink",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"crepe\", \"quantity\": 60, \"unit\": \"kg\", \"color\": \"pink\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "crepe",
+      "quantity": 60,
+      "unit": "kg",
+      "color": "pink",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_008",
+    "message": "bhaiya 20 metre mulmuul bottle green chahiye 🙏",
+    "gold": {
+      "item": "mulmul",
+      "quantity": 20,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"mulmul\", \"quantity\": 20, \"unit\": \"meters\", \"color\": \"bottle green\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "mulmul",
+      "quantity": 20,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_009",
+    "message": "1 thaans navy mulmul lena hai 🙏",
+    "gold": {
+      "item": "mulmul",
+      "quantity": 1,
+      "unit": "thaan",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"mulmul\", \"quantity\": 1, \"unit\": \"thaan\", \"color\": \"navy blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "mulmul",
+      "quantity": 1,
+      "unit": "thaan",
+      "color": "navy blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_010",
+    "message": "bhai 50yds denem yellow chahiye jaldi",
+    "gold": {
+      "item": "denim",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"denim\", \"quantity\": 50, \"unit\": \"yards\", \"color\": \"yellow\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "denim",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_011",
+    "message": "bhaiya 75 metre velvet grey chahiye asap",
+    "gold": {
+      "item": "velvet",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "grey",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"velvet\", \"quantity\": 75, \"unit\": \"meters\", \"color\": \"grey\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "velvet",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "grey",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_012",
+    "message": "yaar 1000 meters khadi yellow chahiye kal tak",
+    "gold": {
+      "item": "khadi",
+      "quantity": 1000,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"khadi\", \"quantity\": 1000, \"unit\": \"meters\", \"color\": \"yellow\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "khadi",
+      "quantity": 1000,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_013",
+    "message": "Yaar sky blue veelvet 10 roll chahiye urgent",
+    "gold": {
+      "item": "velvet",
+      "quantity": 10,
+      "unit": "rolls",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "raw_output": "{\"item\": \"velvet\", \"quantity\": 10, \"unit\": \"rolls\", \"color\": \"sky blue\", \"intent\": \"order\"}",
+    "parsed_prediction": {
+      "item": "velvet",
+      "quantity": 10,
+      "unit": "rolls",
+      "color": "sky blue",
+      "intent": "order"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_040",
+    "message": "rate? 75mtr canvas kala jaldi",
+    "gold": {
+      "item": "canvas",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"canvas\", \"quantity\": 75, \"unit\": \"meters\", \"color\": \"purple\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "canvas",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "purple",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_041",
+    "message": "bhai rate? 25 pieces p.cotton pink jaldi",
+    "gold": {
+      "item": "poly cotton",
+      "quantity": 25,
+      "unit": "pieces",
+      "color": "pink",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"cotton\", \"quantity\": 25, \"unit\": \"pieces\", \"color\": \"pink\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "cotton",
+      "quantity": 25,
+      "unit": "pieces",
+      "color": "pink",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": false,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_042",
+    "message": "rate? 80 m likra maroon",
+    "gold": {
+      "item": "lycra",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"lycra\", \"quantity\": 80, \"unit\": \"meters\", \"color\": \"maroon\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "lycra",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_043",
+    "message": "bhai 15 rolls canvs blue ka rate kya hai kal tak",
+    "gold": {
+      "item": "canvas",
+      "quantity": 15,
+      "unit": "rolls",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"canvas\", \"quantity\": 15, \"unit\": \"rolls\", \"color\": \"blue\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "canvas",
+      "quantity": 15,
+      "unit": "rolls",
+      "color": "blue",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_044",
+    "message": "200 mtrs fleece cream ka rate kya hai",
+    "gold": {
+      "item": "fleece",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "cream",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"fleece\", \"quantity\": 200, \"unit\": \"meters\", \"color\": \"cream\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "fleece",
+      "quantity": 200,
+      "unit": "meters",
+      "color": "cream",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_045",
+    "message": "sir 200kg veelvet maroon ka rate kya hai pls",
+    "gold": {
+      "item": "velvet",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"velvet\", \"quantity\": 200, \"unit\": \"kg\", \"color\": \"maroon\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "velvet",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_046",
+    "message": "bhaiya shifon ka sky blue 200 kilo ka kya bhaav",
+    "gold": {
+      "item": "chiffon",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"sky blue\", \"quantity\": 200, \"unit\": \"kg\", \"color\": \"sky blue\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "sky blue",
+      "quantity": 200,
+      "unit": "kg",
+      "color": "sky blue",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": false,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_047",
+    "message": "yaar 200 yd kotton grey ka rate kya hai",
+    "gold": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "yards",
+      "color": "grey",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"cotton\", \"quantity\": 200, \"unit\": \"yards\", \"color\": \"grey\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "cotton",
+      "quantity": 200,
+      "unit": "yards",
+      "color": "grey",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_048",
+    "message": "bhai rate? 250 meters rayan red 🙏",
+    "gold": {
+      "item": "rayon",
+      "quantity": 250,
+      "unit": "meters",
+      "color": "red",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": 250, \"unit\": \"meters\", \"color\": \"red\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": 250,
+      "unit": "meters",
+      "color": "red",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_049",
+    "message": "75 kg lycra kesariya ka rate kya hai asap",
+    "gold": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "orange",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"lycra\", \"quantity\": 75, \"unit\": \"kg\", \"color\": \"red\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "red",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_050",
+    "message": "Rate? 75 meter lyccra navy jaldi",
+    "gold": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"lycra\", \"quantity\": 75, \"unit\": \"meters\", \"color\": \"navy blue\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "lycra",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "navy blue",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 38,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_051",
+    "message": "Rate? 80 meters jorjet bottle green asap",
+    "gold": {
+      "item": "georgette",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"georgette\", \"quantity\": 80, \"unit\": \"meters\", \"color\": \"green\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "georgette",
+      "quantity": 80,
+      "unit": "meters",
+      "color": "green",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_052",
+    "message": "75 kilo poly maroon ka rate kya hai pls",
+    "gold": {
+      "item": "polyester",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "raw_output": "{\"item\": \"polyester\", \"quantity\": 75, \"unit\": \"kg\", \"color\": \"maroon\", \"intent\": \"price_check\"}",
+    "parsed_prediction": {
+      "item": "polyester",
+      "quantity": 75,
+      "unit": "kg",
+      "color": "maroon",
+      "intent": "price_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_079",
+    "message": "yaar cordroy 20mtr available hai? kal tak",
+    "gold": {
+      "item": "corduroy",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"corduroy\", \"quantity\": 20, \"unit\": \"meters\", \"color\": null, \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "corduroy",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_080",
+    "message": "sir visccose 20 rolls available hai?",
+    "gold": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": \"rolls\", \"color\": null, \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 34,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_081",
+    "message": "kitna stock hai likra peela ka kal tak",
+    "gold": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": "yellow",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"lycra\", \"quantity\": null, \"unit\": null, \"color\": \"sky blue\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "lycra",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_082",
+    "message": "kitna stock hai rayon aasmani ka",
+    "gold": {
+      "item": "rayon",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": null, \"unit\": null, \"color\": \"sky blue\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": null,
+      "unit": null,
+      "color": "sky blue",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_083",
+    "message": "bhaiya 120 kilo fleece kesariya ready hai kya urgent",
+    "gold": {
+      "item": "fleece",
+      "quantity": 120,
+      "unit": "kg",
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"fleece\", \"quantity\": 120, \"unit\": \"kg\", \"color\": \"yellow\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "fleece",
+      "quantity": 120,
+      "unit": "kg",
+      "color": "yellow",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_084",
+    "message": "Bhaiya canvas 4 rolls available hai?",
+    "gold": {
+      "item": "canvas",
+      "quantity": 4,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"canvas\", \"quantity\": 4, \"unit\": \"rolls\", \"color\": null, \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "canvas",
+      "quantity": 4,
+      "unit": "rolls",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 31,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_085",
+    "message": "75 meter linen bottle green ready hai kya",
+    "gold": {
+      "item": "linen",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"linen\", \"quantity\": 75, \"unit\": \"meters\", \"color\": \"bottle green\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "linen",
+      "quantity": 75,
+      "unit": "meters",
+      "color": "bottle green",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_086",
+    "message": "RAYON 40 KG AVAILABLE HAI?",
+    "gold": {
+      "item": "rayon",
+      "quantity": 40,
+      "unit": "kg",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"rayon\", \"quantity\": 40, \"unit\": \"kg\", \"color\": null, \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "rayon",
+      "quantity": 40,
+      "unit": "kg",
+      "color": null,
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 33,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_087",
+    "message": "bhai kitna stock hai cannvas orange ka",
+    "gold": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"canvas\", \"quantity\": null, \"unit\": null, \"color\": \"orange\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "canvas",
+      "quantity": null,
+      "unit": null,
+      "color": "orange",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 30,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_088",
+    "message": "bhai 600mtr viscose pink ready hai kya kal tak",
+    "gold": {
+      "item": "viscose",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "pink",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"viscose\", \"quantity\": 600, \"unit\": \"meters\", \"color\": \"pink\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "viscose",
+      "quantity": 600,
+      "unit": "meters",
+      "color": "pink",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_089",
+    "message": "20 kg viscose navy blue ready hai kya",
+    "gold": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "kg",
+      "color": "navy blue",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": \"kg\", \"color\": \"navy blue\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "kg",
+      "color": "navy blue",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_090",
+    "message": "bhaiya 50 yards viscos brown ready hai kya pls",
+    "gold": {
+      "item": "viscose",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "brown",
+      "intent": "availability_check"
+    },
+    "raw_output": "{\"item\": \"viscose\", \"quantity\": 50, \"unit\": \"yards\", \"color\": \"brown\", \"intent\": \"availability_check\"}",
+    "parsed_prediction": {
+      "item": "viscose",
+      "quantity": 50,
+      "unit": "yards",
+      "color": "brown",
+      "intent": "availability_check"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 35,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_115",
+    "message": "khadi ki quality theek nahi, credit note do",
+    "gold": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"khadi\", \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 31,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_116",
+    "message": "lal denim me shade difference hai, complain karni hai",
+    "gold": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"denim\", \"quantity\": null, \"unit\": null, \"color\": \"red\", \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "denim",
+      "quantity": null,
+      "unit": null,
+      "color": "red",
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_117",
+    "message": "fleece ki quality theek nahi, credit note do",
+    "gold": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"fleece\", \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "fleece",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_118",
+    "message": "Satin ki quality theek nahi, credit note do",
+    "gold": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"satin\", \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "satin",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 31,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_119",
+    "message": "kadi ki quality theek nahi, credit note do",
+    "gold": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"khadi\", \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "khadi",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 31,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_120",
+    "message": "bhai white linan me shade difference hai, complain karni hai asap",
+    "gold": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"linen\", \"quantity\": null, \"unit\": null, \"color\": \"white\", \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "white",
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_121",
+    "message": "brown linen me shade difference hai, complain karni hai",
+    "gold": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "brown",
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"linen\", \"quantity\": null, \"unit\": null, \"color\": \"brown\", \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "linen",
+      "quantity": null,
+      "unit": null,
+      "color": "brown",
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_122",
+    "message": "yaar crodroy ka 200 metre maal kharab hai, replace karo",
+    "gold": {
+      "item": "corduroy",
+      "quantity": 200,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"corduroy\", \"quantity\": 200, \"unit\": \"meters\", \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "corduroy",
+      "quantity": 200,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 37,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_123",
+    "message": "viscose ki quality theek nahi, credit note do",
+    "gold": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"viscose\", \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "viscose",
+      "quantity": null,
+      "unit": null,
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 32,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_124",
+    "message": "fleece ka 20 mtrs maal kharab hai, replace karo asap",
+    "gold": {
+      "item": "fleece",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"fleece\", \"quantity\": 20, \"unit\": \"meters\", \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "fleece",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_125",
+    "message": "shifon ka 20m maal kharab hai, replace karo pls",
+    "gold": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"chiffon\", \"quantity\": 20, \"unit\": \"meters\", \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "chiffon",
+      "quantity": 20,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 1,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": true,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  },
+  {
+    "id": "s_126",
+    "message": "sir 400m crep peela return karna hai asap",
+    "gold": {
+      "item": "crepe",
+      "quantity": 400,
+      "unit": "meters",
+      "color": "yellow",
+      "intent": "complaint_return"
+    },
+    "raw_output": "{\"item\": \"crepe\", \"quantity\": 400, \"unit\": \"meters\", \"color\": null, \"intent\": \"complaint_return\"}",
+    "parsed_prediction": {
+      "item": "crepe",
+      "quantity": 400,
+      "unit": "meters",
+      "color": null,
+      "intent": "complaint_return"
+    },
+    "parse_status": "ok",
+    "schema_valid": true,
+    "schema_errors": [],
+    "strict_format": true,
+    "exact_match": 0,
+    "field_correct": {
+      "item": true,
+      "quantity": true,
+      "unit": true,
+      "color": false,
+      "intent": true
+    },
+    "n_generated_tokens": 36,
+    "hit_max_new_tokens": false,
+    "inference_error": null
+  }
+]

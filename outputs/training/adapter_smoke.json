@@ -1,0 +1,200 @@
+{
+  "adapter_path": "models/jargon_slayer_lora",
+  "adapter_sha256": "0c557074bc8dd38cea7edf745874b37d04e2961cd7d6febef38ea900f032d5b6",
+  "adapter_bytes": 73911112,
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "revision_source": "adapter_config.json",
+  "prompt_sha256": "6e0196780a7c7b4fbcb80f20a3e09ad135d8a1c31bda2d130f4b4f095deeb68c",
+  "generation_config_effective": {
+    "max_length": null,
+    "max_new_tokens": 128,
+    "min_length": null,
+    "min_new_tokens": null,
+    "early_stopping": null,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_mtp": null,
+    "use_cache": null,
+    "cache_implementation": null,
+    "cache_config": null,
+    "max_cache_len": null,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "min_p": null,
+    "top_h": null,
+    "typical_p": null,
+    "epsilon_cutoff": null,
+    "eta_cutoff": null,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": null,
+    "length_penalty": null,
+    "no_repeat_ngram_size": null,
+    "bad_words_ids": null,
+    "renormalize_logits": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": null,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": null,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": null,
+    "output_attentions": null,
+    "output_hidden_states": null,
+    "output_scores": null,
+    "output_logits": null,
+    "return_dict_in_generate": null,
+    "pad_token_id": 151643,
+    "bos_token_id": null,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": null,
+    "decoder_start_token_id": null,
+    "is_assistant": null,
+    "num_assistant_tokens": null,
+    "num_assistant_tokens_schedule": null,
+    "assistant_confidence_threshold": null,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": null,
+    "target_lookbehind": null,
+    "assistant_ensemble_weight": null,
+    "speculation_type": null,
+    "compile_config": null,
+    "disable_compile": null,
+    "continuous_batching_config": null,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": null,
+    "num_beam_groups": null,
+    "constraints": null,
+    "force_words_ids": null,
+    "prefill_chunk_size": null,
+    "_from_model_config": null,
+    "transformers_version": "5.24.1"
+  },
+  "results": [
+    {
+      "message": "Bhai 250 meter cotton ka rate batao, blue colour available hai kya?",
+      "adapter": {
+        "raw_output": "{\"item\": \"cotton\", \"quantity\": 250, \"unit\": \"meters\", \"color\": \"blue\", \"intent\": \"price_check\"}",
+        "parsed": {
+          "item": "cotton",
+          "quantity": 250,
+          "unit": "meters",
+          "color": "blue",
+          "intent": "price_check"
+        },
+        "parse_status": "ok",
+        "schema_errors": [],
+        "strict_format": true
+      },
+      "base_adapter_disabled": {
+        "raw_output": "{\"item\": \"cotton\", \"quantity\": 250.0, \"unit\": \"meter\", \"color\": \"blue\", \"intent\": \"price_check\"}",
+        "parsed": {
+          "item": "cotton",
+          "quantity": 250.0,
+          "unit": "meter",
+          "color": "blue",
+          "intent": "price_check"
+        },
+        "parse_status": "ok",
+        "schema_errors": [
+          "unit_not_allowed:meter"
+        ],
+        "strict_format": true
+      }
+    },
+    {
+      "message": "bhaiya 90 gaj georgette maroon bhej dena kal tak",
+      "adapter": {
+        "raw_output": "{\"item\": \"georgette\", \"quantity\": 90, \"unit\": \"yards\", \"color\": \"maroon\", \"intent\": \"order\"}",
+        "parsed": {
+          "item": "georgette",
+          "quantity": 90,
+          "unit": "yards",
+          "color": "maroon",
+          "intent": "order"
+        },
+        "parse_status": "ok",
+        "schema_errors": [],
+        "strict_format": true
+      },
+      "base_adapter_disabled": {
+        "raw_output": "{\"item\": \"georgette\", \"quantity\": 90, \"unit\": \"gaj\", \"color\": \"maroon\", \"intent\": \"order\"}",
+        "parsed": {
+          "item": "georgette",
+          "quantity": 90,
+          "unit": "gaj",
+          "color": "maroon",
+          "intent": "order"
+        },
+        "parse_status": "ok",
+        "schema_errors": [
+          "unit_not_allowed:gaj"
+        ],
+        "strict_format": true
+      }
+    },
+    {
+      "message": "theek hai bhai, kal milte hain",
+      "adapter": {
+        "raw_output": "{\"item\": null, \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"unclear\"}",
+        "parsed": {
+          "item": null,
+          "quantity": null,
+          "unit": null,
+          "color": null,
+          "intent": "unclear"
+        },
+        "parse_status": "ok",
+        "schema_errors": [],
+        "strict_format": true
+      },
+      "base_adapter_disabled": {
+        "raw_output": "{\"item\": null, \"quantity\": null, \"unit\": null, \"color\": null, \"intent\": \"delivery_status\"}",
+        "parsed": {
+          "item": null,
+          "quantity": null,
+          "unit": null,
+          "color": null,
+          "intent": "delivery_status"
+        },
+        "parse_status": "ok",
+        "schema_errors": [],
+        "strict_format": true
+      }
+    }
+  ],
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "packages": {
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "peft": "0.22.0",
+      "trl": null,
+      "datasets": "5.0.1"
+    },
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56,
+    "bf16_supported_diagnostic_only": true
+  }
+}

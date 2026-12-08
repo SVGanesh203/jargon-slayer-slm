@@ -1,0 +1,22 @@
+{
+  "epoch_val_loss": [],
+  "train_seconds": 254.8,
+  "peak_mem_gb": 7.03,
+  "trainable_params": 18464768,
+  "total_params": 1562179072,
+  "steps": 69,
+  "args": {
+    "mode": "final",
+    "name": "r16_lr2e-4",
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0002,
+    "epochs": 3,
+    "accum": 8,
+    "wd": 0.0,
+    "warmup": 0.1,
+    "seed": 42,
+    "max_steps": 0,
+    "max_val_gen": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "licence_of_base": "apache-2.0",
+  "train_sha256": "553391d45f741d2f8931620c69def1a21a2a271811e99156d6565370143f0840",
+  "prompt_sha256": "6e0196780a7c7b4fbcb80f20a3e09ad135d8a1c31bda2d130f4b4f095deeb68c",
+  "schema_sha256": "9fe47ec840ea122d365996be17bb233dff02a10a52262b5591ef3c1a7cf718e6",
+  "n_train_records": 180,
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "packages": {
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "peft": "0.22.0",
+      "trl": null,
+      "datasets": "5.0.1"
+    },
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56,
+    "bf16_supported_diagnostic_only": true
+  },
+  "epoch_val_loss": [],
+  "train_seconds": 254.8,
+  "peak_mem_gb": 7.03,
+  "trainable_params": 18464768,
+  "total_params": 1562179072,
+  "steps": 69,
+  "args": {
+    "mode": "final",
+    "name": "r16_lr2e-4",
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0002,
+    "epochs": 3,
+    "accum": 8,
+    "wd": 0.0,
+    "warmup": 0.1,
+    "seed": 42,
+    "max_steps": 0,
+    "max_val_gen": 0
+  }
+}

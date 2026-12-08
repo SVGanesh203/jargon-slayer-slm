@@ -1,0 +1,66 @@
+{
+  "epoch_val_loss": [
+    0.1248,
+    0.1075,
+    0.1048
+  ],
+  "train_seconds": 198.2,
+  "peak_mem_gb": 6.87,
+  "trainable_params": 9232384,
+  "total_params": 1552946688,
+  "steps": 45,
+  "args": {
+    "mode": "cv",
+    "name": "r8_lr1e-4",
+    "r": 8,
+    "alpha": 16,
+    "lr": 0.0001,
+    "epochs": 3,
+    "accum": 8,
+    "wd": 0.0,
+    "warmup": 0.1,
+    "seed": 42,
+    "max_steps": 0,
+    "max_val_gen": 0
+  },
+  "gen_metrics": {
+    "n_records": 62,
+    "exact_match_count": 27,
+    "exact_match_pct": 43.55,
+    "json_parseable_count": 62,
+    "json_parseable_pct": 100.0,
+    "schema_valid_count": 60,
+    "schema_valid_pct": 96.77,
+    "strict_format_count": 62,
+    "strict_format_pct": 100.0,
+    "lenient_parse_ok_but_strict_fail": 0,
+    "invalid_json_count": 0,
+    "inference_error_count": 0,
+    "missing_key_count": 0,
+    "extra_key_count": 0,
+    "parsed_but_schema_invalid_count": 2,
+    "truncated_at_max_new_tokens_count": 0,
+    "field_correct_counts": {
+      "item": 52,
+      "quantity": 62,
+      "unit": 61,
+      "color": 48,
+      "intent": 40
+    },
+    "field_accuracy_pct_denominator_n": {
+      "item": 83.87,
+      "quantity": 100.0,
+      "unit": 98.39,
+      "color": 77.42,
+      "intent": 64.52
+    },
+    "wilson_95_exact_match": {
+      "n": 62,
+      "k": 27,
+      "p": 0.43548387096774194,
+      "lower": 0.3194239439101423,
+      "upper": 0.5590723259253417
+    }
+  },
+  "four_field_acc": 89.92
+}
