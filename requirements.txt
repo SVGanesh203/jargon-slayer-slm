@@ -1,0 +1,9 @@
+# Versions OBSERVED in the formal baseline run (Colab, Tesla T4, Python 3.13.16; source: outputs/baseline_summary.json).
+# Colab preinstalls these; we did NOT install or upgrade anything. torch 2.14.1+cu130 is Colab's build: do not reinstall.
+transformers==5.24.1
+accelerate==1.16.0
+huggingface_hub==1.33.0
+safetensors==0.8.0
+tokenizers==0.23.3
+peft==0.22.0
+packaging
