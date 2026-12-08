@@ -42,5 +42,19 @@ The git commit time of this file is the evidence that it predates training._
 - Exact match and intent accuracy are reported per fold as diagnostics only.
 - Small grid only (see approved plan); no search beyond it; the 20 test records are never touched.
 
-## 5. Decisions and changes log
+## 5. Pre-flight measurements (Colab T4, real run of `src/lora_check.py`)
+- LoRA on q,k,v,o,gate,up,down in all 28 layers = 196 wrapped linears; 9,232,384 trainable / 1,552,946,688 total (0.595%) at r=8.
+- Adapter params are fp32 (PEFT default), base frozen fp16; gradients finite.
+- Peak memory: micro-batch 2 = 11.15 GB (loss 0.3612 on 2 train examples before any training); micro-batch 4 = CUDA OOM.
+  -> training uses micro-batch 1 with gradient accumulation 8 (effective batch 8), leaving headroom.
+
+## 6. Training plan (fixed before any run)
+- Fixed: AdamW, weight decay 0.0, warmup 10% then linear decay, grad-clip 1.0, fp16 autocast + GradScaler, dropout 0.05,
+  3 epochs, seed 42, max length 768 (longest example 750 tokens, nothing truncated), loss on assistant JSON + `<|im_end|>` only.
+- CV grid (3 configs, 3 grouped folds each; validation = held-out train fold only): `r8_lr1e-4` (r=8, alpha=16, lr=1e-4),
+  `r8_lr2e-4` (r=8, alpha=16, lr=2e-4), `r16_lr2e-4` (r=16, alpha=32, lr=2e-4).
+- Epoch count is not searched: validation loss is logged each epoch to detect overfitting, and 3 epochs is the fixed setting.
+- Selection: rule in section 4 via `src/cv_select.py`. The final adapter is trained once on all 180 records with the selected config.
+
+## 7. Decisions and changes log
 - (none yet)
