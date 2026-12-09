@@ -1,0 +1,21 @@
+id,message,gold_item,pred_item,gold_quantity,pred_quantity,gold_unit,pred_unit,gold_color,pred_color,gold_intent,pred_intent,parse_status,schema_valid,strict_format,exact_match
+m_test_01,"rate batao georgette ka, maroon colour, 300 mtr",georgette,georgette,300,300,meters,meters,maroon,maroon,price_check,price_check,ok,True,True,1
+m_test_02,"price kya chalega viscose ka sky blue, 250 yds",viscose,viscose,250,250,yards,yards,sky blue,sky blue,price_check,price_check,ok,True,True,1
+m_test_03,"मुझे 200 मीटर रेयॉन चाहिए, नीले रंग में",rayon,rayon,200,200,meters,meters,blue,blue,order,order,ok,True,True,1
+m_test_04,"डेनिम का रेट क्या है, काला?",denim,denim,,,,,black,black,price_check,price_check,ok,True,True,1
+m_test_05,Please confirm availability of 40 rolls black denim.,denim,denim,40,40,rolls,rolls,black,black,availability_check,availability_check,ok,True,True,1
+m_test_06,"Kindly share your best price for 1200 meters polyester, white.",polyester,polyester,1200,1200,meters,meters,white,white,price_check,price_check,ok,True,True,1
+m_test_07,We would like to place an order for 75 kg lycra in navy blue.,lycra,lycra,75,75,kg,kg,navy blue,navy blue,order,order,ok,True,True,1
+m_test_08,kal wala 100m satin ka maal kab tak pahuchega?,satin,satin,100,100,meters,meters,,,delivery_status,delivery_status,ok,True,True,1
+m_test_09,"bhai mera linen ka parcel abhi tak nahi aaya, 30 thaan tha",linen,linen,30,30,thaan,thaan,,,delivery_status,delivery_status,ok,True,True,1
+m_test_10,"pichle hafte jo 50 kg cotton bheja tha usme rang kaccha nikla, wapas lo",cotton,cotton,50,50,kg,kg,,,complaint_return,complaint_return,ok,True,True,1
+m_test_11,"ye khadi ka 20 pieces damage aaya hai, return karna hai",khadi,khadi,20,20,pieces,pieces,,,complaint_return,complaint_return,ok,True,True,1
+m_test_12,"sampl bhejo chifon pink ka, 2 mtr",chiffon,chiffon,2,2,meters,meters,pink,pink,sample_request,sample_request,ok,True,True,1
+m_test_13,bhai velvt ka sampel mil jayega kya? maroon,velvet,velvet,,,,,maroon,maroon,sample_request,sample_request,ok,True,True,1
+m_test_14,ek swatch card bhej do polycotton ka,poly cotton,poly cotton,,,,,,,sample_request,sample_request,ok,True,True,1
+m_test_15,"dedh sau meter crepe chahiye, black",crepe,crepe,150,1,meters,meters,black,black,order,order,ok,True,True,0
+m_test_16,paanch sau gaj mulmul safed mil jayega?,mulmul,mulmul,500,5,yards,yards,white,white,availability_check,availability_check,ok,True,True,0
+m_test_17,"do thaan corduroy bhej dena, bottle green",corduroy,corduroy,2,,thaan,,bottle green,bottle green,order,order,ok,True,True,0
+m_test_18,bhai kuch naya aaya hai kya?,,,,,,,,,availability_check,unclear,ok,True,True,0
+m_test_19,kya rate chal raha hai aaj?,,,,,,,,,price_check,price_check,ok,True,True,1
+m_test_20,"acha dekhta hu, thanks",,,,,,,,,unclear,unclear,ok,True,True,1

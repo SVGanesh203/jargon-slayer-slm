@@ -1,0 +1,207 @@
+{
+  "experiment": "qwen25_1.5b_lora_r16_adapted",
+  "run_timestamp_utc": "2026-12-08T09:42:57+00:00",
+  "model": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "precision": "float16",
+    "parameter_dtypes": {
+      "torch.float16": 338
+    }
+  },
+  "adapter": {
+    "path": "models/jargon_slayer_lora",
+    "sha256": "0c557074bc8dd38cea7edf745874b37d04e2961cd7d6febef38ea900f032d5b6",
+    "r": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "q_proj",
+      "o_proj",
+      "k_proj",
+      "down_proj",
+      "up_proj",
+      "gate_proj",
+      "v_proj"
+    ]
+  },
+  "prompt": {
+    "sha256": "6e0196780a7c7b4fbcb80f20a3e09ad135d8a1c31bda2d130f4b4f095deeb68c"
+  },
+  "test_file": {
+    "sha256": "b27e9d6f78cd3510fb34ca8bf5aa8743091f1bbfc9fd3f14e79096192fb44199",
+    "n_records": 20
+  },
+  "generation_config_effective": {
+    "max_length": null,
+    "max_new_tokens": 128,
+    "min_length": null,
+    "min_new_tokens": null,
+    "early_stopping": null,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_mtp": null,
+    "use_cache": null,
+    "cache_implementation": null,
+    "cache_config": null,
+    "max_cache_len": null,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "min_p": null,
+    "top_h": null,
+    "typical_p": null,
+    "epsilon_cutoff": null,
+    "eta_cutoff": null,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": null,
+    "length_penalty": null,
+    "no_repeat_ngram_size": null,
+    "bad_words_ids": null,
+    "renormalize_logits": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": null,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": null,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": null,
+    "output_attentions": null,
+    "output_hidden_states": null,
+    "output_scores": null,
+    "output_logits": null,
+    "return_dict_in_generate": null,
+    "pad_token_id": 151643,
+    "bos_token_id": null,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": null,
+    "decoder_start_token_id": null,
+    "is_assistant": null,
+    "num_assistant_tokens": null,
+    "num_assistant_tokens_schedule": null,
+    "assistant_confidence_threshold": null,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": null,
+    "target_lookbehind": null,
+    "assistant_ensemble_weight": null,
+    "speculation_type": null,
+    "compile_config": null,
+    "disable_compile": null,
+    "continuous_batching_config": null,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": null,
+    "num_beam_groups": null,
+    "constraints": null,
+    "force_words_ids": null,
+    "prefill_chunk_size": null,
+    "_from_model_config": null,
+    "transformers_version": "5.24.1"
+  },
+  "generation_identical_to_baseline": true,
+  "runtime": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "packages": {
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "1.33.0",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "peft": "0.22.0",
+      "trl": null,
+      "datasets": "5.0.1"
+    },
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56,
+    "bf16_supported_diagnostic_only": true
+  },
+  "metrics": {
+    "n_records": 20,
+    "exact_match_count": 16,
+    "exact_match_pct": 80.0,
+    "json_parseable_count": 20,
+    "json_parseable_pct": 100.0,
+    "schema_valid_count": 20,
+    "schema_valid_pct": 100.0,
+    "strict_format_count": 20,
+    "strict_format_pct": 100.0,
+    "lenient_parse_ok_but_strict_fail": 0,
+    "invalid_json_count": 0,
+    "inference_error_count": 0,
+    "missing_key_count": 0,
+    "extra_key_count": 0,
+    "parsed_but_schema_invalid_count": 0,
+    "truncated_at_max_new_tokens_count": 0,
+    "field_correct_counts": {
+      "item": 20,
+      "quantity": 17,
+      "unit": 19,
+      "color": 20,
+      "intent": 19
+    },
+    "field_accuracy_pct_denominator_n": {
+      "item": 100.0,
+      "quantity": 85.0,
+      "unit": 95.0,
+      "color": 100.0,
+      "intent": 95.0
+    },
+    "wilson_95_exact_match": {
+      "n": 20,
+      "k": 16,
+      "p": 0.8,
+      "lower": 0.5839782779742401,
+      "upper": 0.9193436467288
+    }
+  },
+  "family_breakdown": {
+    "T1_rate_first_qty_last": {
+      "exact_match": 2,
+      "n": 2
+    },
+    "T2_devanagari_b": {
+      "exact_match": 2,
+      "n": 2
+    },
+    "T3_formal_english": {
+      "exact_match": 3,
+      "n": 3
+    },
+    "T4_delivery_followup": {
+      "exact_match": 2,
+      "n": 2
+    },
+    "T5_complaint_story": {
+      "exact_match": 2,
+      "n": 2
+    },
+    "T6_typo_sample": {
+      "exact_match": 3,
+      "n": 3
+    },
+    "T7_number_words": {
+      "exact_match": 0,
+      "n": 3
+    },
+    "T8_vague_missing": {
+      "exact_match": 2,
+      "n": 3
+    }
+  },
+  "wall_clock_seconds": 72.2
+}
