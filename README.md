@@ -163,3 +163,8 @@ All numbers below are read from the runs ([`outputs/baseline_summary.json`](outp
 - CV intent scores are not interpretable as generalisation (some intents have one or two training families).
 - Gold conventions (canonical unit names, `gaj` = yards, `sky blue` as one value, vague messages) are project decisions.
 - One item per message; no deadline or price extraction.
+
+## 8. Colab Deploy
+
+-  for Link access jargon_slayer_slm(https://colab.research.google.com/drive/1QQC8i5B_0F7FQZm8bDAn6blpc4U8AK-q?usp=sharing)
+- for download jargon_slayer_slm.ipyub
