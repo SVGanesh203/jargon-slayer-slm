@@ -166,5 +166,5 @@ All numbers below are read from the runs ([`outputs/baseline_summary.json`](outp
 
 ## 8. Colab Deploy
 
--  for download jargon_slayer_slm(jargon_slayer_slm.ipyub)
+-  for download [jargon_slayer_slm](notebooks/jargon_slayer_slm.ipynb)
 
